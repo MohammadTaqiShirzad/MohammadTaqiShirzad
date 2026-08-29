@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="./images/banner.png" width="100%" alt="Web Development Banner">
+  <img src="./images/development.gif" width="100%" alt="Web Development Banner">
 </p>
 
 ---
@@ -28,7 +28,7 @@
 
 <td width="45%">
 
-<img src="./images/developer.png" width="100%" alt="Developer">
+<img src="./images/developing.gif" width="100%" alt="Developer">
 
 </td>
 </tr>
