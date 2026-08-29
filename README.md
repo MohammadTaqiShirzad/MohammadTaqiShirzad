@@ -63,9 +63,9 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center"> 
-  <img 
+   <img 
     src="https://github-readme-stats.vercel.app/api?username=MohammadTaqiShirzad&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Mohammad Taqi Shirzad's GitHub Stats"
+    alt="GitHub Stats"
   />
 </p>
 
