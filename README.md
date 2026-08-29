@@ -1,4 +1,4 @@
-## Hi there 👋<h1 align="center">Hi 👋, I'm Mohammad Taqi Shirzad</h1>
+<h1 align="center">Hi 👋, I'm Mohammad Taqi Shirzad</h1>
 
 <h3 align="center">
   Software Engineering Student | Frontend Web Developer | Future Full-Stack Developer
